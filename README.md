@@ -63,6 +63,3 @@ The report is built on a **Star Schema** data model optimized for DAX performanc
 - **Power BI Desktop:** Data modeling, DAX calculations, custom visual design, and interactive cross-filtering.
 - **Power Query (M):** Data cleaning, outlier and anomaly handling, and schema transformation.
 - **DAX (Data Analysis Expressions):** Custom measures for KPIs, tipping rates, and time-based comparisons.
-- **Power BI Desktop:** Data modeling, DAX calculations, custom visual design, and interactive cross-filtering.
-- **Power Query (M):** Data cleaning, outlier and anomaly handling, and schema transformation.
-- **DAX (Data Analysis Expressions):** Custom measures for KPIs, tipping rates, and time-based comparisons.
