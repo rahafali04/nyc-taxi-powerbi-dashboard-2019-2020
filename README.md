@@ -56,6 +56,13 @@ The report is built on a **Star Schema** data model optimized for DAX performanc
 1. **Page 1 — Executive Overview & Temporal Analysis:** High-level KPIs, monthly revenue/trip trends (2019–2020), hourly demand curve, and day-of-week distribution.
 2. **Page 2 — Geographic & Borough Analysis:** Interactive pickup/dropoff zone maps, borough market share breakdown, top revenue zones, and inter-borough revenue flow matrix.
 3. **Page 3 — Fare, Distance & Payment Insights:** Payment method split, tipping rate analysis, trip distance distribution, and fare-vs-distance scatter correlation.
+
+---
+
+## 🛠️ Tools & Technologies
+- **Power BI Desktop:** Data modeling, DAX calculations, custom visual design, and interactive cross-filtering.
+- **Power Query (M):** Data cleaning, outlier and anomaly handling, and schema transformation.
+- **DAX (Data Analysis Expressions):** Custom measures for KPIs, tipping rates, and time-based comparisons.
 - **Power BI Desktop:** Data modeling, DAX calculations, custom visual design, and interactive cross-filtering.
 - **Power Query (M):** Data cleaning, outlier and anomaly handling, and schema transformation.
 - **DAX (Data Analysis Expressions):** Custom measures for KPIs, tipping rates, and time-based comparisons.
